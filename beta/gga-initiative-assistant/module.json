@@ -1,0 +1,42 @@
+{
+  "id": "gga-initiative-assistant",
+  "title": "GGA Initiative Assistant",
+  "description": "Configure GURPS 4e turn order and start combat with selected tokens.",
+  "version": "0.1.0-beta.3",
+  "authors": [
+    {
+      "name": "Philip Brown"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "maximum": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "gurps",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.18.27"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "lib-wrapper",
+        "type": "module"
+      }
+    ]
+  },
+  "esmodules": [
+    "main.mjs"
+  ],
+  "styles": [
+    "initiative.css"
+  ],
+  "readme": "README.md",
+  "url": "https://github.com/Farmeroz/foundry-gurps-modules/tree/main/beta/gga-initiative-assistant",
+  "manifest": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-initiative-assistant/module.json",
+  "download": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-initiative-assistant/gga-initiative-assistant-v0.1.0-beta.3.zip"
+}
