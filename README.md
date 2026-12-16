@@ -11,14 +11,16 @@ An unofficial collection of modules by Phil Brown (`Farmeroz`) for Foundry Virtu
 
 Foundry can use the same manifest URL for future updates.  The complete plain-text list is also available in [`manifest-urls.txt`](manifest-urls.txt).
 
+[Jump to the public betas](#public-betas)
+
 ## Module catalogue
 
-The full catalogue was checked on **8 October 2026**.  GM Control Sheet, Casting Assistant, and Manual Damage were updated on **17 December 2026**.  Each listed release includes a manifest and module ZIP.  Prereleases are available from individual release pages and are not listed as stable versions.
+The full catalogue was checked on **8 October 2026**.  GM Control Sheet, Casting Assistant, and Manual Damage were updated on **17 December 2026**.  Each listed release includes a manifest and module ZIP.  Public betas are listed separately below.
 
 | Module | Version | Minimum Foundry | Verified Foundry | Requirements | Manifest | Source and releases |
 | --- | ---: | ---: | ---: | --- | --- | --- |
 | GGA Ammunition & Resource Assistant | 1.2.0 | 13 | 14.367 | GGA 0.18.0+, libWrapper | [Manifest](https://github.com/Farmeroz/gga-ammo-resource-assistant/releases/latest/download/module.json) | [Repository](https://github.com/Farmeroz/gga-ammo-resource-assistant) · [Releases](https://github.com/Farmeroz/gga-ammo-resource-assistant/releases) |
-| GGA Casting Assistant | 0.7.2 | 14 | 14.367 | GGA 0.18.0+, libWrapper | [Manifest](https://github.com/Farmeroz/gga-casting-assistant/releases/latest/download/module.json) | [Repository](https://github.com/Farmeroz/gga-casting-assistant) · [Releases](https://github.com/Farmeroz/gga-casting-assistant/releases) |
+| GGA Casting Assistant | 0.7.3 | 14 | 14.367 | GGA 0.18.0+, libWrapper | [Manifest](https://github.com/Farmeroz/gga-casting-assistant/releases/latest/download/module.json) | [Repository](https://github.com/Farmeroz/gga-casting-assistant) · [Releases](https://github.com/Farmeroz/gga-casting-assistant/releases) |
 | GGA Expanded Criticals | 0.1.3 | 14 | 14 | GGA 0.18.0+ | [Manifest](https://github.com/Farmeroz/gga-expanded-criticals/releases/latest/download/module.json) | [Repository](https://github.com/Farmeroz/gga-expanded-criticals) · [Releases](https://github.com/Farmeroz/gga-expanded-criticals/releases) |
 | GGA GM Control Sheet | 0.5.1 | 14 | 14.367 | GGA 0.18.0+, libWrapper | [Manifest](https://github.com/Farmeroz/gga-gm-control-sheet/releases/latest/download/module.json) | [Repository](https://github.com/Farmeroz/gga-gm-control-sheet) · [Releases](https://github.com/Farmeroz/gga-gm-control-sheet/releases) · [Guide](https://github.com/Farmeroz/gga-gm-control-sheet/blob/main/GGA-GM-Control-Sheet-User-Guide.pdf) |
 | GGA: GURPS Cone Regions | 0.3.0 | 14 | 14.367 | GGA 0.18.0+ | [Manifest](https://github.com/Farmeroz/gga-gurps-cones/releases/latest/download/module.json) | [Repository](https://github.com/Farmeroz/gga-gurps-cones) · [Releases](https://github.com/Farmeroz/gga-gurps-cones/releases) |
@@ -31,9 +33,21 @@ The full catalogue was checked on **8 October 2026**.  GM Control Sheet, Casting
 
 `modules.json` contains the same stable catalogue, including module descriptions, in a machine-readable form.
 
+## Public betas
+
+Back up your world before testing. Both modules require **libWrapper** and GURPS 4e Game Aid 0.18.x. Use the manifest links below for installation and future beta updates. Please report issues [here](https://github.com/Farmeroz/foundry-gurps-modules/issues) with the module, Foundry, and GGA versions and steps to reproduce.
+
+| Module | Beta version | Foundry | Minimum GGA | Install |
+| --- | --- | --- | --- | --- |
+| [GGA Additional Attributes](https://github.com/Farmeroz/foundry-gurps-modules/tree/main/beta/gga-additional-attributes) | 0.1.0-rc.13 | 13–14 | 0.18.23 | [Manifest](https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-additional-attributes/module.json) · [ZIP](https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-additional-attributes/gga-additional-attributes-v0.1.0-rc.13.zip) |
+| [GGA Initiative Assistant](https://github.com/Farmeroz/foundry-gurps-modules/tree/main/beta/gga-initiative-assistant) | 0.1.0-beta.3 | 14 | 0.18.27 | [Manifest](https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-initiative-assistant/module.json) · [ZIP](https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-initiative-assistant/gga-initiative-assistant-v0.1.0-beta.3.zip) |
+
+- **Additional Attributes** lets you create characteristics and secondary attributes, reassign skills, and review imports from GCS or GCA. Check linked attacks after reimporting. If the old name matches several usages, choose the correct one under **Linked attacks & defences**.
+- **Initiative Assistant** lets the GM keep the world's initiative formula or choose another. Select tokens and use **Quick Start** in the combat tracker to start an encounter, or **Add selected** to bring in reinforcements.
+
 ## Recent catalogue updates
 
-- **GGA 0.18.28 (17 December 2026)** – GM Control Sheet 0.5.1 preserves the Fright Check cap.  Casting Assistant 0.7.2 handles the new modifier path and two-handed melee labels.  Reselect ambiguous linked attacks after GCS import.  Manual Damage 0.5.5 passes area and cone effects to the native Diffuse calculation.  All three retain earlier GGA 0.18.x support and existing manifest URLs.  Back up the world before updating GGA.
+- **GGA 0.18.28 (17 December 2026)** – GM Control Sheet 0.5.1 preserves the Fright Check cap.  Casting Assistant 0.7.3 handles the new modifier path and two-handed melee labels and usage notes moved by GCS reimport.  Reselect ambiguous linked attacks after GCS import.  Manual Damage 0.5.5 passes area and cone effects to the native Diffuse calculation.  All three retain earlier GGA 0.18.x support and existing manifest URLs.  Back up the world before updating GGA.
 
 - **Casting Assistant 0.7.1 (31 October 2026):** supports GGA 0.18.24 PDF labels and custom book codes, and safely recovers unique melee attack links after GGA 0.18.25 GCS reimports. Ambiguous attacks require selection in the profile. Existing manifest URLs remain valid. See the [GGA 0.18.x compatibility review](compatibility/GGA-0.18.24-0.18.26.md) for scope, validation, and checks for the other modules. GGA 1.0 migration remains deferred.
 

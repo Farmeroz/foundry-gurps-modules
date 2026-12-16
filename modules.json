@@ -20,10 +20,10 @@
     {
       "id": "gga-casting-assistant",
       "title": "GGA Casting Assistant",
-      "version": "0.7.2",
+      "version": "0.7.3",
       "repository": "https://github.com/Farmeroz/gga-casting-assistant",
       "manifest": "https://github.com/Farmeroz/gga-casting-assistant/releases/latest/download/module.json",
-      "download": "https://github.com/Farmeroz/gga-casting-assistant/releases/download/v0.7.2/gga-casting-assistant-v0.7.2.zip",
+      "download": "https://github.com/Farmeroz/gga-casting-assistant/releases/download/v0.7.3/gga-casting-assistant-v0.7.3.zip",
       "minimumFoundry": "14",
       "verifiedFoundry": "14.367",
       "minimumGGA": "0.18.0",
@@ -161,5 +161,39 @@
       "description": "Pings for Foundry v14: configurable mouse and keyboard controls, player names, custom images, animation, and screen-moving pings. Based on Azzurite's Pings, without Settings Extender."
     }
   ],
-  "lastChecked": "2026-10-08"
+  "lastChecked": "2026-10-08",
+  "betas": [
+    {
+      "id": "gga-additional-attributes",
+      "title": "GGA Additional Attributes",
+      "version": "0.1.0-rc.13",
+      "channel": "beta",
+      "repository": "https://github.com/Farmeroz/foundry-gurps-modules/tree/main/beta/gga-additional-attributes",
+      "manifest": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-additional-attributes/module.json",
+      "download": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-additional-attributes/gga-additional-attributes-v0.1.0-rc.13.zip",
+      "minimumFoundry": "13",
+      "maximumFoundry": "14",
+      "minimumGGA": "0.18.23",
+      "requires": [
+        "lib-wrapper"
+      ],
+      "description": "Custom and derived attributes, skill reassignment, and portable campaign configurations for GURPS 4e Game Aid."
+    },
+    {
+      "id": "gga-initiative-assistant",
+      "title": "GGA Initiative Assistant",
+      "version": "0.1.0-beta.3",
+      "channel": "beta",
+      "repository": "https://github.com/Farmeroz/foundry-gurps-modules/tree/main/beta/gga-initiative-assistant",
+      "manifest": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-initiative-assistant/module.json",
+      "download": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-initiative-assistant/gga-initiative-assistant-v0.1.0-beta.3.zip",
+      "minimumFoundry": "14",
+      "maximumFoundry": "14",
+      "minimumGGA": "0.18.27",
+      "requires": [
+        "lib-wrapper"
+      ],
+      "description": "Configure GURPS 4e turn order and start combat with selected tokens."
+    }
+  ]
 }

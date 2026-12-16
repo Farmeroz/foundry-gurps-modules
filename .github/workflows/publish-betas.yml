@@ -1,0 +1,34 @@
+name: Publish GGA beta packages
+on:
+  push:
+    branches: [main]
+    paths: ['beta/*/*.zip']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify archives and publish prereleases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          for id in gga-additional-attributes gga-initiative-assistant; do
+            folder="beta/$id"
+            version=$(jq -er '.version' "$folder/module.json")
+            [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+-(beta|rc)\.[0-9]+$ ]]
+            tag="$id-v$version"
+            zip="$folder/$tag.zip"
+            unzip -tq "$zip"
+            unzip -p "$zip" "$id/module.json" | cmp - "$folder/module.json"
+            if gh release view "$tag" >/dev/null 2>&1; then continue; fi
+            title=$(jq -er '.title' "$folder/module.json")
+            manifest=$(jq -er '.manifest' "$folder/module.json")
+            gh release create "$tag" "$zip" "$folder/module.json" --prerelease --target "$GITHUB_SHA" \
+              --title "$title $version (public beta)" \
+              --notes "Back up your test world and enable libWrapper. Use this [Foundry manifest]($manifest) for installation and beta updates. See the [module guide](https://github.com/$GITHUB_REPOSITORY/tree/main/$folder) for requirements and instructions."
+          done

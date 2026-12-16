@@ -32,3 +32,11 @@ https://github.com/Farmeroz/gurps-manual-add/releases/latest/download/module.jso
 
 Simple Pings
 https://github.com/Farmeroz/simple-pings/releases/latest/download/module.json
+
+# Public beta manifest URLs
+
+GGA Additional Attributes (beta)
+https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-additional-attributes/module.json
+
+GGA Initiative Assistant (beta)
+https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-initiative-assistant/module.json
