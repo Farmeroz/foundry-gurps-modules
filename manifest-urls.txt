@@ -40,3 +40,12 @@ https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-a
 
 GGA Initiative Assistant (beta)
 https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-initiative-assistant/module.json
+
+GGA Buff & Effect Assistant (beta)
+https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-buff-effect-assistant/module.json
+
+GURPS Layered Armour (beta)
+https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gurps-layered-armour/module.json
+
+GGA Vitality Reserve (beta)
+https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-vitality-reserve/module.json
