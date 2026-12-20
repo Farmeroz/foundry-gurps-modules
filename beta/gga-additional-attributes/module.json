@@ -2,7 +2,7 @@
   "id": "gga-additional-attributes",
   "title": "GGA Additional Attributes",
   "description": "Custom and derived attributes, skill reassignment, and portable campaign configurations for GURPS 4e Game Aid.",
-  "version": "0.1.0-rc.13",
+  "version": "0.1.0-rc.15",
   "authors": [
     {
       "name": "Phil Brown",
@@ -39,5 +39,5 @@
   "readme": "README.md",
   "url": "https://github.com/Farmeroz/foundry-gurps-modules/tree/main/beta/gga-additional-attributes",
   "manifest": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-additional-attributes/module.json",
-  "download": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-additional-attributes/gga-additional-attributes-v0.1.0-rc.13.zip"
+  "download": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-additional-attributes/gga-additional-attributes-v0.1.0-rc.15.zip"
 }

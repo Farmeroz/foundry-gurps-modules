@@ -15,7 +15,7 @@ Foundry can use the same manifest URL for future updates.  The complete plain-te
 
 ## Module catalogue
 
-The full catalogue was checked on **8 October 2026**.  GM Control Sheet, Casting Assistant, and Manual Damage were updated on **17 December 2026**.  Each listed release includes a manifest and module ZIP.  Public betas are listed separately below.
+The full catalogue was checked on **8 October 2026**.  GM Control Sheet, Casting Assistant, and Manual Damage were updated on **17 December 2026**.  Each listed stable release includes a manifest and module ZIP.  Public betas are listed separately below.
 
 | Module | Version | Minimum Foundry | Verified Foundry | Requirements | Manifest | Source and releases |
 | --- | ---: | ---: | ---: | --- | --- | --- |
@@ -35,17 +35,38 @@ The full catalogue was checked on **8 October 2026**.  GM Control Sheet, Casting
 
 ## Public betas
 
-Back up your world before testing. Both modules require **libWrapper** and GURPS 4e Game Aid 0.18.x. Use the manifest links below for installation and future beta updates. Please report issues [here](https://github.com/Farmeroz/foundry-gurps-modules/issues) with the module, Foundry, and GGA versions and steps to reproduce.
+Back up your world before testing. These modules require **libWrapper** and GURPS 4e Game Aid 0.18.x. Use the manifest links below for installation and future beta updates. Please report issues [here](https://github.com/Farmeroz/foundry-gurps-modules/issues) with the module, Foundry, and GGA versions and steps to reproduce.
 
-| Module | Beta version | Foundry | Minimum GGA | Install |
+| Module | Beta version | Foundry | GGA minimum or limit | Install |
 | --- | --- | --- | --- | --- |
-| [GGA Additional Attributes](https://github.com/Farmeroz/foundry-gurps-modules/tree/main/beta/gga-additional-attributes) | 0.1.0-rc.13 | 13–14 | 0.18.23 | [Manifest](https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-additional-attributes/module.json) · [ZIP](https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-additional-attributes/gga-additional-attributes-v0.1.0-rc.13.zip) |
+| [GGA Buff & Effect Assistant](https://github.com/Farmeroz/foundry-gurps-modules/tree/main/beta/gga-buff-effect-assistant) | 0.1.0-beta.1 | 14 | 0.18.28 only | [Manifest](https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-buff-effect-assistant/module.json) · [ZIP](https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-buff-effect-assistant/gga-buff-effect-assistant-v0.1.0-beta.1.zip) · [Guide](https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-buff-effect-assistant/GGA-Buff-Effect-Assistant-Beta-1-Guide.pdf) |
+| [GURPS Layered Armour](https://github.com/Farmeroz/foundry-gurps-modules/tree/main/beta/gurps-layered-armour) | 0.4.2-beta.1 | 14 | 0.18.0 | [Manifest](https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gurps-layered-armour/module.json) · [ZIP](https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gurps-layered-armour/gurps-layered-armour-v0.4.2-beta.1.zip) |
+| [GGA Vitality Reserve](https://github.com/Farmeroz/foundry-gurps-modules/tree/main/beta/gga-vitality-reserve) | 0.1.6-beta.1 | 14 | 0.18.23 | [Manifest](https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-vitality-reserve/module.json) · [ZIP](https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-vitality-reserve/gga-vitality-reserve-v0.1.6-beta.1.zip) |
+| [GGA Additional Attributes](https://github.com/Farmeroz/foundry-gurps-modules/tree/main/beta/gga-additional-attributes) | 0.1.0-rc.15 | 13–14 | 0.18.23 | [Manifest](https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-additional-attributes/module.json) · [ZIP](https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-additional-attributes/gga-additional-attributes-v0.1.0-rc.15.zip) |
 | [GGA Initiative Assistant](https://github.com/Farmeroz/foundry-gurps-modules/tree/main/beta/gga-initiative-assistant) | 0.1.0-beta.3 | 14 | 0.18.27 | [Manifest](https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-initiative-assistant/module.json) · [ZIP](https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-initiative-assistant/gga-initiative-assistant-v0.1.0-beta.3.zip) |
+
+### Buff & Effect Assistant Beta 1
+
+Start with **Foundry v14, GGA 0.18.28 and libWrapper**. Open the wand to apply bonuses or penalties to tokens and world actors. Review thrust, swing and fixed attacks once, then save recurring effects as presets or hotbar macros. [Read the four-page guide](https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-buff-effect-assistant/GGA-Buff-Effect-Assistant-Beta-1-Guide.pdf).
+
+**Updated for this beta**
+
+- **Additional Attributes rc.15** supports temporary custom scores, linked skills and pool limits.
+- **Layered Armour 0.4.2-beta.1** applies temporary DR at locations managed by armour profiles.
+- **Vitality Reserve 0.1.6-beta.1** lets characters spend excess VR after a temporary limit drops.
+
+Only install the companions you use. Layered Armour and Vitality Reserve each use the same module ID as their stable edition. To opt in, back up the world and install the beta manifest in place of the stable version. The stable links above remain available.
+
+**Existing versions** work without an update. Casting Assistant 0.7.3 manages linked spells, GM Control Sheet 0.5.1 supplies roster targets, Roll Clarity 0.2.0 shows active effects, and Initiative Assistant 0.1.0-beta.3 can use adjusted Speed on new rolls.
+
+### Other beta features
 
 - **Additional Attributes** lets you create characteristics and secondary attributes, reassign skills, and review imports from GCS or GCA. Check linked attacks after reimporting. If the old name matches several usages, choose the correct one under **Linked attacks & defences**.
 - **Initiative Assistant** lets the GM keep the world's initiative formula or choose another. Select tokens and use **Quick Start** in the combat tracker to start an encounter, or **Add selected** to bring in reinforcements.
 
 ## Recent catalogue updates
+
+- **20 December 2026** – Added Buff & Effect Assistant Beta 1, updated Additional Attributes, and added optional Layered Armour and Vitality Reserve betas.
 
 - **GGA 0.18.28 (17 December 2026)** – GM Control Sheet 0.5.1 preserves the Fright Check cap.  Casting Assistant 0.7.3 handles the new modifier path and two-handed melee labels and usage notes moved by GCS reimport.  Reselect ambiguous linked attacks after GCS import.  Manual Damage 0.5.5 passes area and cone effects to the native Diffuse calculation.  All three retain earlier GGA 0.18.x support and existing manifest URLs.  Back up the world before updating GGA.
 

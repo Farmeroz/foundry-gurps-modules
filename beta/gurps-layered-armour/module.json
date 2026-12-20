@@ -1,0 +1,45 @@
+{
+  "id": "gurps-layered-armour",
+  "title": "GURPS Layered Armour",
+  "description": "Layered GURPS 4e armour for GGA ADD, including Hardened, flexible and degrading armour, plus optional Basic Set and Shields Up! shield damage, condition, repairs, and undo.",
+  "version": "0.4.2-beta.1",
+  "authors": [
+    {
+      "name": "Phil Brown",
+      "url": "https://github.com/Farmeroz"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "gurps",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.18.0",
+          "verified": "0.18.23"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "lib-wrapper",
+        "type": "module"
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/armour.css"
+  ],
+  "url": "https://github.com/Farmeroz/foundry-gurps-modules/tree/main/beta/gurps-layered-armour",
+  "readme": "README.md",
+  "license": "LICENSE",
+  "manifest": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gurps-layered-armour/module.json",
+  "download": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gurps-layered-armour/gurps-layered-armour-v0.4.2-beta.1.zip"
+}

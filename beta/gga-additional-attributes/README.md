@@ -1,18 +1,33 @@
-# GGA Additional Attributes
+# GGA Additional Attributes | 0.1.0-rc.15
+
+**Public beta for GURPS 4e.** Back up your world first. In Foundry Setup, open **Add-on Modules**, choose **Install Module** and paste the [manifest URL](https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-additional-attributes/module.json) into **Manifest URL**. Enable libWrapper and the module in Manage Modules.
+
+Use [Buff & Effect Assistant Beta 1](https://github.com/Farmeroz/foundry-gurps-modules/tree/main/beta/gga-buff-effect-assistant) on Foundry v14 and GGA 0.18.28 for the optional integration. 
+
+## Buff & Effect Assistant Beta 1
+
+This update supports temporary custom scores and pool limits. The assistant is optional for ordinary use.
+
+For a GGA tracker, choose **Maximum tracker** in the wand, then choose the exact tracker name, such as ER (Magic). In an extra row use **Maximum tracker: ER (Magic)**. Casting Assistant reads the same tracker. Names ignore case and surrounding spaces. Each actor needs one uniquely named tracker with a positive starting maximum. Reordering trackers is fine. After renaming one, update its presets. Armour and shield condition trackers, damage trackers and threshold tallies are excluded.
+
+For an Additional Attributes pool, install the rc.15 companion. Choose **Maximum** followed by the pool name and abbreviation in the wand. Presets use the definition ID and survive renames. Pool definition limits still apply. A temporarily larger pool starts with its existing points, even when the permanent resizing policy preserves the percentage or number spent.
+
+Choose a signed whole number. A temporary change to capacity never fills or drains the reserve. The effects manager shows the current points and limit. If a bonus ends while points exceed the normal maximum, those points remain. Additional Attributes lets you spend them down without losing the difference. GGA's native tracker buttons can clamp an over-limit balance on the next edit when maximum enforcement is on. Check the balance before using those buttons. Pause temporary effects before editing a permanent tracker limit or reimporting a character.
+
+**Live check** — Start with ER (Magic) at 7/10. Apply +4 to its maximum and check for 7/14 in GGA and Casting Assistant. Spend 3 points. End the effect and check for 4/10. Repeat on a custom pool and test a penalty. Confirm that an unrelated tally stays unchanged.
+
+## Campaign setup
 
 Create custom attributes and derived secondary characteristics for **GURPS 4e Game Aid**. Configure a campaign visually, give individual characters their own values and skill assignments, and transport the configuration as JSON.
 
-**Version 0.1.0-rc.13 – public beta.** Foundry 13–14, GGA 0.18.23 or later in the 0.18 series, and libWrapper.
 
-## Install this beta
+## Install this prerelease
 
-In Foundry Setup, open **Add-on Modules → Install Module** and paste the [manifest URL](https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-additional-attributes/module.json) into **Manifest URL**.  Enable libWrapper and the module in your test world.  Back up the world first.
+1. Close the Foundry world.
+2. Extract the runtime ZIP into your Foundry user-data `Data/modules` directory. The resulting path must be `Data/modules/gga-additional-attributes/module.json`.
+3. Start the world and enable **libWrapper** and **GGA Additional Attributes** in Manage Modules.
+4. Open **Configure Settings → GGA Additional Attributes → Open campaign designer**, use the token control, or enter `/attributes` in chat.
 
-Open **Configure Settings → GGA Additional Attributes → Open campaign designer**, use the token control, or enter `/attributes` in chat.
-
-### After a GCS reimport
-
-Open **Character → Linked attacks & defences**.  A unique link follows changes to usage notes and the † marker.  If several usages could match, select the governing skill on the correct row, remove the old link, and click **Apply**.  Check the resulting level, Parry, and Block.
 
 You can also right-click an owned character in the **Actors sidebar → Additional Attributes**, or right-click its canvas token and click the **Additional Attributes** icon in the token HUD. Upgrade by replacing the existing module folder while the world is closed, then reload the browser. Existing configuration is retained.
 
@@ -77,7 +92,7 @@ GURPS is a trademark of Steve Jackson Games. This unofficial game aid is not end
 
 ## Development
 
-The install ZIP contains the runtime files and documentation.  The source tests use GGA actor method excerpts under the MIT licence.
+Install development dependencies with `npm install`, then `npm test`. `node tools/serve-preview.mjs` opens the standalone UI harness at `http://127.0.0.1:8766`. It uses sample actors and is not a substitute for live Foundry testing. `npm run build` creates an installable ZIP that also includes the source, tests, and development tools. Tests include excerpts of GGA's MIT-licensed actor methods, with attribution in `tests/fixtures`.
 
 ### Creating attributes from a character
 
