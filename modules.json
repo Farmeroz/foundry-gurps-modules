@@ -166,11 +166,11 @@
     {
       "id": "gga-additional-attributes",
       "title": "GGA Additional Attributes",
-      "version": "0.1.0-rc.13",
+      "version": "0.1.0-rc.15",
       "channel": "beta",
       "repository": "https://github.com/Farmeroz/foundry-gurps-modules/tree/main/beta/gga-additional-attributes",
       "manifest": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-additional-attributes/module.json",
-      "download": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-additional-attributes/gga-additional-attributes-v0.1.0-rc.13.zip",
+      "download": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-additional-attributes/gga-additional-attributes-v0.1.0-rc.15.zip",
       "minimumFoundry": "13",
       "maximumFoundry": "14",
       "minimumGGA": "0.18.23",
