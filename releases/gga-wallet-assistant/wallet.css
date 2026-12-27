@@ -1,0 +1,247 @@
+.gwa .window-content {
+  overflow: auto;
+  padding: 14px;
+}
+.gwa .gwa-body {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.gwa .line,
+.gwa .balance {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  justify-content: space-between;
+}
+.gwa .balance {
+  background: #247a721a;
+  border: 1px solid #358b8070;
+  border-radius: 6px;
+  padding: 12px;
+  font-size: 13px;
+  flex-wrap: wrap;
+}
+.gwa .balance b {
+  display: block;
+  font-size: 18px;
+  font-variant-numeric: tabular-nums;
+  margin-top: 5px;
+}
+.gwa h3 {
+  font-size: 17px;
+  margin: 8px 0 0;
+  border-bottom: 1px solid #8886;
+  padding-bottom: 4px;
+}
+.gwa button {
+  width: auto;
+  flex: none;
+  font-size: 13px;
+}
+.gwa input:not([type="checkbox"]),
+.gwa select {
+  flex: 1;
+  min-width: 0;
+}
+.gwa label {
+  display: flex;
+  align-items: center;
+}
+.gwa summary {
+  cursor: pointer;
+  padding: 5px 0;
+  font-weight: 600;
+}
+.gwa small {
+  display: block;
+  margin: 4px 0 7px;
+  opacity: 0.85;
+}
+.gwa .stack {
+  border-bottom: 1px solid #8885;
+  padding-bottom: 8px;
+  overflow-wrap: anywhere;
+}
+.gwa [role="alert"] {
+  border-left: 4px solid #cc8521;
+  padding-left: 8px;
+}
+.gcs-identity-text button.gwa-open,
+.window-header button.gwa-open {
+  width: 24px;
+  height: 22px;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+  display: inline-flex;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  align-items: center;
+  justify-content: center;
+}
+.gwa-open i {
+  margin: 0;
+}
+.gwa button.gwa-total {
+  height: auto;
+  text-align: left;
+  display: block;
+  line-height: normal;
+  background: transparent;
+  border: 1px solid transparent;
+  padding: 4px;
+  color: inherit;
+}
+.gwa button.gwa-total:is(:hover, :focus-visible) {
+  border-color: currentColor;
+}
+.gwa .gwa-total i {
+  font-size: 10px;
+  opacity: 0.75;
+}
+.gwa .gwa-editor label {
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  min-width: 0;
+}
+.gwa .gwa-editor .line {
+  margin-bottom: 6px;
+}
+
+.gwa .gwa-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.gwa .gwa-grid label {
+  display: grid;
+  gap: 4px;
+}
+.gwa .gwa-grid input,
+.gwa .gwa-grid select,
+.gwa details > select {
+  width: 100%;
+}
+.gwa .gwa-list .line {
+  padding: 6px 0;
+  border-bottom: 1px solid #8886;
+}
+.gwa .gwa-list span {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.gwa .gwa-list,
+.gwa .gwa-changes {
+  max-height: 180px;
+  overflow: auto;
+}
+.gwa .line select[name="location"] {
+  flex: 2;
+}
+.gwa details .line {
+  margin: 5px 0;
+}
+.gwa .line h3 {
+  border: 0;
+  margin: 0;
+}
+
+.gwa .gwa-trades:empty {
+  display: none;
+}
+.gwa .gwa-trades {
+  border-block: 1px solid #8886;
+  padding: 5px 0;
+}
+.gwa .gwa-fields label {
+  gap: 8px;
+  align-items: center;
+  margin: 4px 0;
+}
+.gwa .gwa-fields select {
+  width: 100%;
+}
+.gwa .gwa-stacks {
+  max-height: 155px;
+  overflow: auto;
+}
+.gwa .gwa-review:not(:empty) {
+  padding: 10px;
+  background: #247a721a;
+  border: 1px solid #358b8070;
+  border-radius: 5px;
+}
+.gwa .gwa-trades b {
+  white-space: nowrap;
+}
+.gwa .gwa-trades .line span {
+  overflow-wrap: anywhere;
+}
+.gwa .gwa-nav {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--gwa-nav-bg, #262831);
+  color: #f7f7f9;
+  padding: 8px 10px;
+  border-radius: 6px;
+}
+.theme-light .gwa .gwa-nav,
+.gwa.theme-light .gwa-nav {
+  --gwa-nav-bg: #e0ebe8;
+  color: #172826;
+}
+.gwa .gwa-nav button {
+  background: transparent;
+  color: inherit;
+  border: 1px solid currentColor;
+  min-height: 30px;
+}
+.gwa .gwa-nav button:hover,
+.gwa .gwa-nav button:focus-visible {
+  background: #479c9340;
+}
+.gwa .gwa-discard {
+  margin-top: 8px;
+  padding: 6px;
+}
+.gwa .gwa-discard[hidden] {
+  display: none;
+}
+.gwa .gwa-party label {
+  align-items: center;
+  gap: 8px;
+  margin: 6px 0;
+}
+.gwa .gwa-party [hidden] {
+  display: none !important;
+}
+.gwa .gwa-party .gwa-balance {
+  padding: 12px;
+  background: #267b751a;
+  border: 1px solid #368b8070;
+  border-radius: 6px;
+}
+.gwa .gwa-party .gwa-scroll {
+  max-height: 185px;
+  overflow: auto;
+}
+.gwa .gwa-party input[type="number"] {
+  max-width: 68px;
+}
+.gwa .gwa-party .gwa-review p {
+  white-space: pre-line;
+}
+.gwa .gwa-party .line {
+  margin: 4px 0;
+  overflow-wrap: anywhere;
+}
+
+.gcs-root .gwa-overview{padding:6px 18px;border-bottom:1px solid var(--gcs-line)}
+.gcs-root .gwa-overview summary{cursor:pointer;font-weight:600}
+.gcs-root .gwa-overview>div{display:flex;gap:5px;flex-wrap:wrap;margin:5px 0}
+.gcs-root .gwa-overview button{flex:1;display:grid;line-height:1.35;height:auto;min-width:92px;padding:5px}
+.gcs-root button[data-gcs=wallet]{font-size:12px;font-variant-numeric:tabular-nums;white-space:normal;height:auto}

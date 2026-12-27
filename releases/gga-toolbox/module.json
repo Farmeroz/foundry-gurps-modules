@@ -1,0 +1,37 @@
+{
+  "id": "gga-toolbox",
+  "title": "GGA Toolbox (Beta)",
+  "description": "Beta. Personal launcher, favourites, canvas shortcuts and module catalogue for GURPS Fourth Edition Game Aid.",
+  "version": "0.1.1",
+  "authors": [
+    {
+      "name": "Philip Brown",
+      "url": "https://github.com/Farmeroz"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "maximum": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "gurps",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.18.28"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "main.mjs"
+  ],
+  "styles": [
+    "toolbox.css"
+  ],
+  "readme": "README.md",
+  "manifest": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-toolbox/module.json",
+  "download": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-toolbox/gga-toolbox-v0.1.1.zip",
+  "url": "https://github.com/Farmeroz/foundry-gurps-modules/tree/main/releases/gga-toolbox"
+}

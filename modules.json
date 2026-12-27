@@ -3,6 +3,57 @@
   "owner": "Farmeroz",
   "modules": [
     {
+      "id": "gga-buff-effect-assistant",
+      "title": "GGA – Buff & Effect Assistant",
+      "version": "0.1.1",
+      "channel": "beta",
+      "repository": "https://github.com/Farmeroz/foundry-gurps-modules/tree/main/releases/gga-buff-effect-assistant",
+      "manifest": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-buff-effect-assistant/module.json",
+      "download": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-buff-effect-assistant/gga-buff-effect-assistant-v0.1.1.zip",
+      "minimumFoundry": "14",
+      "maximumFoundry": "14",
+      "minimumGGA": "0.18.28",
+      "requires": [
+        "lib-wrapper"
+      ],
+      "description": "GURPS 4e | Temporary attributes, skills, attacks and defences with saved presets and GM shortcuts.",
+      "guide": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-buff-effect-assistant/GGA-Buff-Effect-Assistant-Beta-1-Guide.pdf",
+      "maximumGGA": "0.18.28",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "gga-wallet-assistant",
+      "title": "GGA – Wallet Assistant",
+      "version": "0.1.1",
+      "channel": "beta",
+      "repository": "https://github.com/Farmeroz/foundry-gurps-modules/tree/main/releases/gga-wallet-assistant",
+      "manifest": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-wallet-assistant/module.json",
+      "download": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-wallet-assistant/gga-wallet-assistant-v0.1.1.zip",
+      "minimumFoundry": "14",
+      "minimumGGA": "0.18.28",
+      "requires": [],
+      "description": "Manage accounts, currency, transfers, shared funds, loot and GM roster balances.",
+      "guide": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-wallet-assistant/GGA-Wallet-Assistant-Guide-v0.1.1.pdf",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "gga-additional-attributes",
+      "title": "GGA Additional Attributes",
+      "version": "0.1.1",
+      "channel": "beta",
+      "repository": "https://github.com/Farmeroz/foundry-gurps-modules/tree/main/releases/gga-additional-attributes",
+      "manifest": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-additional-attributes/module.json",
+      "download": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-additional-attributes/gga-additional-attributes-v0.1.1.zip",
+      "minimumFoundry": "13",
+      "maximumFoundry": "14",
+      "minimumGGA": "0.18.23",
+      "requires": [
+        "lib-wrapper"
+      ],
+      "description": "Custom and derived attributes, skill reassignment, and portable campaign configurations for GURPS 4e Game Aid.",
+      "lastChecked": "2026-12-27"
+    },
+    {
       "id": "gga-ammo-resource-assistant",
       "title": "GGA Ammunition & Resource Assistant",
       "version": "1.2.0",
@@ -49,32 +100,35 @@
     {
       "id": "gga-gm-control-sheet",
       "title": "GGA GM Control Sheet",
-      "version": "0.5.1",
+      "version": "0.5.2",
       "repository": "https://github.com/Farmeroz/gga-gm-control-sheet",
       "manifest": "https://github.com/Farmeroz/gga-gm-control-sheet/releases/latest/download/module.json",
-      "download": "https://github.com/Farmeroz/gga-gm-control-sheet/releases/download/v0.5.1/gga-gm-control-sheet-v0.5.1.zip",
+      "download": "https://github.com/Farmeroz/gga-gm-control-sheet/releases/download/v0.5.2/gga-gm-control-sheet-v0.5.2.zip",
       "minimumFoundry": "14",
       "verifiedFoundry": "14.367",
       "minimumGGA": "0.18.0",
       "requires": [
         "lib-wrapper"
       ],
-      "description": "A GM overview for GURPS 4e Game Aid: PC and NPC rosters, private batch rolls, player roll requests, and group modifiers.",
-      "lastChecked": "2026-12-17"
+      "description": "GM roster, financial overview, group checks, roll requests and modifiers.",
+      "lastChecked": "2026-12-27"
     },
     {
-      "id": "gga-gurps-cones",
-      "title": "GGA: GURPS Cone Regions",
-      "version": "0.3.0",
-      "repository": "https://github.com/Farmeroz/gga-gurps-cones",
-      "manifest": "https://github.com/Farmeroz/gga-gurps-cones/releases/latest/download/module.json",
-      "download": "https://github.com/Farmeroz/gga-gurps-cones/releases/download/v0.3.0/gga-gurps-cones-v0.3.0.zip",
+      "id": "gga-initiative-assistant",
+      "title": "GGA Initiative Assistant",
+      "version": "0.1.1",
+      "channel": "beta",
+      "repository": "https://github.com/Farmeroz/foundry-gurps-modules/tree/main/releases/gga-initiative-assistant",
+      "manifest": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-initiative-assistant/module.json",
+      "download": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-initiative-assistant/gga-initiative-assistant-v0.1.1.zip",
       "minimumFoundry": "14",
-      "verifiedFoundry": "14.367",
-      "minimumGGA": "0.18.0",
-      "requires": [],
-      "description": "GURPS 4e cone and circular area Regions, reusable shape macros with physical dimensions, and recipient handoff to Manual Damage.",
-      "lastChecked": "2026-10-14"
+      "maximumFoundry": "14",
+      "minimumGGA": "0.18.27",
+      "requires": [
+        "lib-wrapper"
+      ],
+      "description": "Configure GURPS 4e turn order and start combat with selected tokens.",
+      "lastChecked": "2026-12-27"
     },
     {
       "id": "gga-roll-clarity",
@@ -90,19 +144,50 @@
       "description": "Roll visibility labels and blind-roll confirmations for GURPS 4e Game Aid."
     },
     {
+      "id": "gga-toolbox",
+      "title": "GGA Toolbox",
+      "version": "0.1.1",
+      "channel": "beta",
+      "repository": "https://github.com/Farmeroz/foundry-gurps-modules/tree/main/releases/gga-toolbox",
+      "manifest": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-toolbox/module.json",
+      "download": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-toolbox/gga-toolbox-v0.1.1.zip",
+      "minimumFoundry": "14",
+      "maximumFoundry": "14",
+      "minimumGGA": "0.18.28",
+      "requires": [],
+      "description": "Personal launcher, favourites, canvas shortcuts and module catalogue for GURPS Fourth Edition Game Aid.",
+      "lastChecked": "2026-12-27"
+    },
+    {
       "id": "gga-vitality-reserve",
       "title": "GGA Vitality Reserve",
-      "version": "0.1.5",
+      "version": "0.1.7",
       "repository": "https://github.com/Farmeroz/gga-vitality-reserve",
       "manifest": "https://github.com/Farmeroz/gga-vitality-reserve/releases/latest/download/module.json",
-      "download": "https://github.com/Farmeroz/gga-vitality-reserve/releases/download/v0.1.5/gga-vitality-reserve-v0.1.5.zip",
+      "download": "https://github.com/Farmeroz/gga-vitality-reserve/releases/download/v0.1.7/gga-vitality-reserve-v0.1.7.zip",
       "minimumFoundry": "14",
       "minimumGGA": "0.18.23",
       "requires": [
         "lib-wrapper"
       ],
       "description": "Vitality Reserve for GURPS 4e: tracker setup, VR-first injury, configurable healing, and GGA damage-effect integration.",
-      "verifiedFoundry": "14"
+      "verifiedFoundry": "14",
+      "channel": "beta",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "gga-gurps-cones",
+      "title": "GGA: GURPS Cone Regions",
+      "version": "0.3.0",
+      "repository": "https://github.com/Farmeroz/gga-gurps-cones",
+      "manifest": "https://github.com/Farmeroz/gga-gurps-cones/releases/latest/download/module.json",
+      "download": "https://github.com/Farmeroz/gga-gurps-cones/releases/download/v0.3.0/gga-gurps-cones-v0.3.0.zip",
+      "minimumFoundry": "14",
+      "verifiedFoundry": "14.367",
+      "minimumGGA": "0.18.0",
+      "requires": [],
+      "description": "GURPS 4e cone and circular area Regions, reusable shape macros with physical dimensions, and recipient handoff to Manual Damage.",
+      "lastChecked": "2026-10-14"
     },
     {
       "id": "gurps-action-chases",
@@ -120,17 +205,19 @@
     {
       "id": "gurps-layered-armour",
       "title": "GURPS Layered Armour",
-      "version": "0.4.1",
+      "version": "0.4.3",
       "repository": "https://github.com/Farmeroz/gurps-layered-armour",
       "manifest": "https://github.com/Farmeroz/gurps-layered-armour/releases/latest/download/module.json",
-      "download": "https://github.com/Farmeroz/gurps-layered-armour/releases/download/v0.4.1/gurps-layered-armour-v0.4.1.zip",
+      "download": "https://github.com/Farmeroz/gurps-layered-armour/releases/download/v0.4.3/gurps-layered-armour-v0.4.3.zip",
       "minimumFoundry": "14",
       "minimumGGA": "0.18.0",
       "requires": [
         "lib-wrapper"
       ],
       "description": "Layered GURPS 4e armour for GGA ADD, including Hardened, flexible and degrading armour, plus optional Basic Set and Shields Up! shield damage, condition, repairs, and undo.",
-      "verifiedFoundry": "14"
+      "verifiedFoundry": "14",
+      "channel": "beta",
+      "lastChecked": "2026-12-27"
     },
     {
       "id": "gurps-manual-add",
@@ -161,39 +248,124 @@
       "description": "Pings for Foundry v14: configurable mouse and keyboard controls, player names, custom images, animation, and screen-moving pings. Based on Azzurite's Pings, without Settings Extender."
     }
   ],
-  "lastChecked": "2026-10-08",
+  "lastChecked": "2026-12-27",
   "betas": [
+    {
+      "id": "gga-buff-effect-assistant",
+      "title": "GGA – Buff & Effect Assistant",
+      "version": "0.1.1",
+      "channel": "beta",
+      "repository": "https://github.com/Farmeroz/foundry-gurps-modules/tree/main/releases/gga-buff-effect-assistant",
+      "manifest": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-buff-effect-assistant/module.json",
+      "download": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-buff-effect-assistant/gga-buff-effect-assistant-v0.1.1.zip",
+      "minimumFoundry": "14",
+      "maximumFoundry": "14",
+      "minimumGGA": "0.18.28",
+      "requires": [
+        "lib-wrapper"
+      ],
+      "description": "GURPS 4e | Temporary attributes, skills, attacks and defences with saved presets and GM shortcuts.",
+      "guide": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-buff-effect-assistant/GGA-Buff-Effect-Assistant-Beta-1-Guide.pdf",
+      "maximumGGA": "0.18.28",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "gga-wallet-assistant",
+      "title": "GGA – Wallet Assistant",
+      "version": "0.1.1",
+      "channel": "beta",
+      "repository": "https://github.com/Farmeroz/foundry-gurps-modules/tree/main/releases/gga-wallet-assistant",
+      "manifest": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-wallet-assistant/module.json",
+      "download": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-wallet-assistant/gga-wallet-assistant-v0.1.1.zip",
+      "minimumFoundry": "14",
+      "minimumGGA": "0.18.28",
+      "requires": [],
+      "description": "Manage accounts, currency, transfers, shared funds, loot and GM roster balances.",
+      "guide": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-wallet-assistant/GGA-Wallet-Assistant-Guide-v0.1.1.pdf",
+      "lastChecked": "2026-12-27"
+    },
     {
       "id": "gga-additional-attributes",
       "title": "GGA Additional Attributes",
-      "version": "0.1.0-rc.15",
+      "version": "0.1.1",
       "channel": "beta",
-      "repository": "https://github.com/Farmeroz/foundry-gurps-modules/tree/main/beta/gga-additional-attributes",
-      "manifest": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-additional-attributes/module.json",
-      "download": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-additional-attributes/gga-additional-attributes-v0.1.0-rc.15.zip",
+      "repository": "https://github.com/Farmeroz/foundry-gurps-modules/tree/main/releases/gga-additional-attributes",
+      "manifest": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-additional-attributes/module.json",
+      "download": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-additional-attributes/gga-additional-attributes-v0.1.1.zip",
       "minimumFoundry": "13",
       "maximumFoundry": "14",
       "minimumGGA": "0.18.23",
       "requires": [
         "lib-wrapper"
       ],
-      "description": "Custom and derived attributes, skill reassignment, and portable campaign configurations for GURPS 4e Game Aid."
+      "description": "Custom and derived attributes, skill reassignment, and portable campaign configurations for GURPS 4e Game Aid.",
+      "lastChecked": "2026-12-27"
     },
     {
       "id": "gga-initiative-assistant",
       "title": "GGA Initiative Assistant",
-      "version": "0.1.0-beta.3",
+      "version": "0.1.1",
       "channel": "beta",
-      "repository": "https://github.com/Farmeroz/foundry-gurps-modules/tree/main/beta/gga-initiative-assistant",
-      "manifest": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-initiative-assistant/module.json",
-      "download": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/beta/gga-initiative-assistant/gga-initiative-assistant-v0.1.0-beta.3.zip",
+      "repository": "https://github.com/Farmeroz/foundry-gurps-modules/tree/main/releases/gga-initiative-assistant",
+      "manifest": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-initiative-assistant/module.json",
+      "download": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-initiative-assistant/gga-initiative-assistant-v0.1.1.zip",
       "minimumFoundry": "14",
       "maximumFoundry": "14",
       "minimumGGA": "0.18.27",
       "requires": [
         "lib-wrapper"
       ],
-      "description": "Configure GURPS 4e turn order and start combat with selected tokens."
+      "description": "Configure GURPS 4e turn order and start combat with selected tokens.",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "gga-toolbox",
+      "title": "GGA Toolbox",
+      "version": "0.1.1",
+      "channel": "beta",
+      "repository": "https://github.com/Farmeroz/foundry-gurps-modules/tree/main/releases/gga-toolbox",
+      "manifest": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-toolbox/module.json",
+      "download": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-toolbox/gga-toolbox-v0.1.1.zip",
+      "minimumFoundry": "14",
+      "maximumFoundry": "14",
+      "minimumGGA": "0.18.28",
+      "requires": [],
+      "description": "Personal launcher, favourites, canvas shortcuts and module catalogue for GURPS Fourth Edition Game Aid.",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "gga-vitality-reserve",
+      "title": "GGA Vitality Reserve",
+      "version": "0.1.7",
+      "repository": "https://github.com/Farmeroz/gga-vitality-reserve",
+      "manifest": "https://github.com/Farmeroz/gga-vitality-reserve/releases/latest/download/module.json",
+      "download": "https://github.com/Farmeroz/gga-vitality-reserve/releases/download/v0.1.7/gga-vitality-reserve-v0.1.7.zip",
+      "minimumFoundry": "14",
+      "minimumGGA": "0.18.23",
+      "requires": [
+        "lib-wrapper"
+      ],
+      "description": "Vitality Reserve for GURPS 4e: tracker setup, VR-first injury, configurable healing, and GGA damage-effect integration.",
+      "verifiedFoundry": "14",
+      "channel": "beta",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "gurps-layered-armour",
+      "title": "GURPS Layered Armour",
+      "version": "0.4.3",
+      "repository": "https://github.com/Farmeroz/gurps-layered-armour",
+      "manifest": "https://github.com/Farmeroz/gurps-layered-armour/releases/latest/download/module.json",
+      "download": "https://github.com/Farmeroz/gurps-layered-armour/releases/download/v0.4.3/gurps-layered-armour-v0.4.3.zip",
+      "minimumFoundry": "14",
+      "minimumGGA": "0.18.0",
+      "requires": [
+        "lib-wrapper"
+      ],
+      "description": "Layered GURPS 4e armour for GGA ADD, including Hardened, flexible and degrading armour, plus optional Basic Set and Shields Up! shield damage, condition, repairs, and undo.",
+      "verifiedFoundry": "14",
+      "channel": "beta",
+      "lastChecked": "2026-12-27"
     }
   ]
 }
