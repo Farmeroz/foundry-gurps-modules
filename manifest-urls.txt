@@ -1,7 +1,7 @@
 GGA – Buff & Effect Assistant 0.1.2 (Beta)
 https://github.com/Farmeroz/gga-buff-effect-assistant/releases/latest/download/module.json
 
-GGA – Wallet Assistant 0.1.2 (Beta)
+GGA – Wallet Assistant 0.1.3 (Beta)
 https://github.com/Farmeroz/gga-wallet-assistant/releases/latest/download/module.json
 
 GGA Additional Attributes 0.1.2 (Beta)
