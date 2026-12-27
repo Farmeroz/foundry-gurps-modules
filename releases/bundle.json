@@ -1,0 +1,10 @@
+{
+  "tag": "wallet-toolbox-0.1.1",
+  "modules": [
+    "gga-additional-attributes",
+    "gga-initiative-assistant",
+    "gga-buff-effect-assistant",
+    "gga-wallet-assistant",
+    "gga-toolbox"
+  ]
+}

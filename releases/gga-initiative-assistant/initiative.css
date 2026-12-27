@@ -1,0 +1,87 @@
+.gia-panel {
+  display: grid;
+  gap: 0.85rem;
+  padding: 0.3rem;
+  max-height: 75vh;
+  overflow: auto;
+  color: var(--color-text-primary, inherit);
+}
+.gia-panel [hidden] {
+  display: none !important;
+}
+.gia-builder {
+  display: grid;
+  gap: 0.65rem;
+}
+.gia-builder button {
+  justify-self: start;
+}
+.gia-panel label {
+  display: grid;
+  gap: 0.35rem;
+  font-weight: 600;
+}
+.gia-panel select,
+.gia-panel textarea {
+  width: 100%;
+  min-width: 0;
+}
+.gia-panel textarea,
+.gia-panel code {
+  font: 0.88em/1.5 monospace;
+}
+.gia-panel label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: normal;
+}
+.gia-panel small {
+  margin-top: -0.5rem;
+  line-height: 1.4;
+}
+.gia-panel section {
+  padding: 0.8rem 1rem;
+  border-inline-start: 3px solid var(--color-border-highlight, #99713b);
+  background: var(--color-bg-option, rgba(128, 128, 128, 0.1));
+}
+.gia-panel output {
+  display: block;
+  white-space: pre-line;
+  line-height: 1.5;
+  margin-top: 0.5rem;
+  font-variant-numeric: tabular-nums;
+}
+.gia-panel output::first-line {
+  font-size: 1.15em;
+  font-weight: bold;
+}
+.gia-panel summary {
+  cursor: pointer;
+}
+.gia-panel code {
+  display: block;
+  overflow-wrap: anywhere;
+  padding-block: 0.6rem;
+}
+.gia-panel footer,
+.gia-tools {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+.gia-panel footer {
+  justify-content: end;
+}
+.gia-panel footer button {
+  width: auto;
+  padding-inline: 0.85rem;
+}
+.gia-tools {
+  padding: 0.35rem 0.5rem;
+}
+.gia-tools button {
+  flex: 1;
+  min-width: 0;
+  font-size: 0.9em;
+}
