@@ -1,3 +1,5 @@
-# GGA Initiative Assistant (Beta)
+# GGA Initiative Assistant
 
-The [current release](https://github.com/Farmeroz/foundry-gurps-modules/tree/main/releases/gga-initiative-assistant) is 0.1.1. Use the [current manifest](https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-initiative-assistant/module.json) for new installations. The old module.json remains an update path. Earlier archives and guides in this directory are historical.
+[Current source, documentation, and issues](https://github.com/Farmeroz/gga-initiative-assistant) · [Latest release](https://github.com/Farmeroz/gga-initiative-assistant/releases/latest) · [Foundry manifest](https://github.com/Farmeroz/gga-initiative-assistant/releases/latest/download/module.json)
+
+The module now has its own repository. This directory retains earlier files for reference and keeps the original Foundry update address working. Existing users can check for updates without reinstalling.
