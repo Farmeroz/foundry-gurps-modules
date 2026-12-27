@@ -1,4 +1,4 @@
-import {ID,defaults,builtins,arrange,status,sorted,move,scene} from './model.mjs'
+import {ID,defaults,builtins,arrange,status,sorted,move,scene,reconcile} from './model.mjs'
 import {catalogue} from './catalogue.mjs'
 const App=foundry.applications.api.ApplicationV2
 const esc=value=>String(value??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
@@ -31,6 +31,14 @@ export function register(mod,def){
  tools.set(id,{id,mod,label:String(def.label),group:def.group==='Favourites'?'Other':String(def.group||'Other'),icon:def.icon||'fa-solid fa-puzzle-piece',gm:!!def.gm,info:def.description,run:def.run,allowed:def.allowed})
  if(win?.rendered)win.render({force:true})
  return id
+}
+
+async function refreshToolbar(){
+ if(!ui.controls?.render)return false
+ try{
+ await ui.controls.render({reset:true})
+ return true
+ }catch{return false}
 }
 function save(next){
  cache=next
@@ -106,11 +114,14 @@ export class Toolbox extends App{
  root.innerHTML=`<nav class="gt-row">${small?button('full','Full panel',icon('fa-solid fa-expand')+' Full panel'):menu('tools','Tools')+menu('modules','Modules')+menu('edit','Edit layout')+control('compact','Compact launcher','compress','')}
  ${control('pin','Keep launcher open','thumbtack','',p.pin)}</nav>
  ${edit?`<div class="gt-options">
+ ${options('toolbar','Toolbar buttons',{only:'Toolbox only',pinned:'Toolbox + pinned',all:'Show all'},p)}
+ </div><small>Choose which supported module buttons appear alongside Toolbox. Pins are saved in every mode.</small>
+ <div class="gt-options">
  ${options('mode','Open as',{compact:'Compact',panel:'Full panel'},p)}
  ${options('labels','Labels',{icons:'Icons only',names:'Names',detail:'Details'},p)}
  ${options('size','Size',{small:'Small',medium:'Medium',large:'Large'},p)}
  ${options('columns','Columns',{1:1,2:2,3:3,4:4,5:5},p)}</div>
- <small>Drag rows within a group or drag group titles. Star a favourite, pin a canvas shortcut, or toggle visibility with the eye. Canvas changes take effect after a reload.</small>`:
+ <small>Drag rows within a group or drag group titles. Star a favourite, pin a canvas shortcut, or toggle visibility with the eye. Toolbar changes apply immediately.</small>`:
  `<div class="gt-search"><input type="search" placeholder="Search ${catalog?'modules':'tools'}" aria-label="Search" value="${esc(this.search)}">
  ${catalog?check('active','Active only',p):check('stars','Favourites',p)}</div>`}
  ${catalog?`<div class="gt-row">${options('filter','Show',{all:'All modules',installed:'Installed',missing:'Not installed',attention:'Needs attention',beta:'Beta'},this)}${game.user.isGM?button('manage','Manage modules') :''}</div><small>Versions compared with this Toolbox release. No background downloads.</small>`:''}
@@ -121,7 +132,12 @@ export class Toolbox extends App{
  filterList(root,edit?'':this.search)
  const rerender=async next=>{
  const top=find(root,'.gt-content').scrollTop
- if(next)await save(next)
+ if(next){
+ const old=prefs()
+ const refresh=['toolbar','canvas','order','groups'].some(k=>JSON.stringify(old[k])!==JSON.stringify(next[k]))
+ await save(next)
+ if(refresh)this.changed=!await refreshToolbar()
+ }
  if(this.rendered){await this.render({force:true});const scroll=this.element.querySelector('.gt-content');if(scroll)scroll.scrollTop=top}
  }
  root.oninput=e=>{if(e.target.type==='search'){this.search=e.target.value;filterList(root,this.search)}}
@@ -165,7 +181,7 @@ export class Toolbox extends App{
  if(cmd==='pin')n.pin=!n.pin
  if(['favourites','canvas','hidden'].includes(cmd)){
  n[cmd]=n[cmd].includes(key)?n[cmd].filter(t=>t!==key):[...n[cmd],key]
- if(cmd==='canvas')this.changed=true
+ 
  }
  if(['up','down','groupUp','groupDown'].includes(cmd)){reorder(n,cmd.startsWith('group'),key,cmd.toLowerCase().endsWith('up')?-1:1);this.changed=true}
  return rerender(n)
@@ -219,7 +235,11 @@ Hooks.on('getSceneControlButtons',controls=>{if(controls.tokens?.tools)controls.
 Hooks.once('setup',()=>{
  Hooks.on('getSceneControlButtons',controls=>scene(controls,items().filter(usable),prefs(),game,launch,toggle))
 })
-Hooks.once('ready',()=>Hooks.callAll('ggaToolboxReady',game.modules.get(ID).api))
+Hooks.on('renderSceneControls',(_app,el)=>reconcile(el?.[0]??el,items().filter(usable),prefs()))
+Hooks.once('ready',()=>{
+ Hooks.callAll('ggaToolboxReady',game.modules.get(ID).api)
+ if(ui.controls?.rendered)void refreshToolbar()
+})
 Hooks.on('hotbarDrop',(_bar,data,slot)=>{
  if(data?.type!=='GGAToolbox')return
  hotbar(data,slot).catch(e=>ui.notifications.warn(e.message));return false

@@ -34,7 +34,7 @@ moduleTools('gga-buff-effect-assistant','Game Master',[['buff','Apply effects','
 moduleTools('gga-initiative-assistant','Game Master',[['init','Initiative','list-ol','open','',true,'Configure turn order'],['start','Quick combat','flag-checkered','start','',true,'Confirm before starting combat']])
 moduleTools('gga-additional-attributes','Game Master',[['definitions','Define attributes','sliders','open','',true,'Campaign designer',[{tab:'campaign'}]]])
 export const builtins=items
-export const defaults=()=>({version:1,favourites:[],hidden:[],canvas:[],order:[],groups:[],mode:'compact',size:'medium',columns:3,labels:'names',active:true,stars:false,pin:false})
+export const defaults=()=>({version:1,toolbar:'pinned',favourites:[],hidden:[],canvas:[],order:[],groups:[],mode:'compact',size:'medium',columns:3,labels:'names',active:true,stars:false,pin:false})
 export function move(ids,id,index){
  const copy=ids.filter(x=>x!==id)
  copy.splice(Math.max(0,Math.min(copy.length,index)),0,id);return copy
@@ -69,6 +69,19 @@ export function status(entry,game){
  if(entry.version&&compare(entry.version,m.version)>0)return {...result,issue:true,state:'Update available'}
  return result
 }
+
+export function suppress(t,p){
+ return p.toolbar==='only'||(p.toolbar!=='all'&&!p.canvas.includes(t.id))
+}
+// Catch launchers registered after our scene hook. Only touch known buttons.
+export function reconcile(root,tools,p){
+ if(!root?.querySelectorAll)return
+ const hidden=new Set(tools.filter(t=>t.native&&suppress(t,p)).map(t=>t.native.split(':').pop()))
+ for(const button of root.querySelectorAll('[data-tool]')){
+ const row=button.parentElement?.matches('li')&&button.parentElement.childElementCount===1?button.parentElement:button
+ row.classList.toggle('gga-toolbox-suppressed',hidden.has(button.dataset.tool))
+ }
+}
 export function scene(controls,tools,p,game,launch,toggle){
  const tokens=controls.tokens?.tools
  if(!tokens)return
@@ -79,9 +92,9 @@ export function scene(controls,tools,p,game,launch,toggle){
  const [group,key]=t.native?.includes(':')?t.native.split(':'):['tokens',t.native]
  const original=key&&controls[group]?.tools?.[key]
  if(original?.button&&original.name===key&&original.visible!==false){
- if(!p.canvas.includes(t.id))original.visible=false
- else original.order=110+order.indexOf(t.id)
- }else if(!key&&p.canvas.includes(t.id)){
+ if(suppress(t,p))delete controls[group].tools[key]
+ else if(p.toolbar!=='all')original.order=110+order.indexOf(t.id)
+ }else if(!key&&p.toolbar!=='only'&&p.canvas.includes(t.id)){
  const name=ID+'-'+t.id
  tokens[name]={name,title:t.label,order:110+order.indexOf(t.id),button:true,icon:t.icon,onChange:()=>launch(t.id)}
  }

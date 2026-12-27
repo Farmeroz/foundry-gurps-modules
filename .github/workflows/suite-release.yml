@@ -19,7 +19,7 @@ jobs:
           import json,zipfile,pathlib,subprocess,re
           bundle=json.load(open('releases/bundle.json'))
           tag=bundle['tag']
-          assert re.fullmatch(r'wallet-toolbox-[0-9.]+',tag)
+          assert tag is None or re.fullmatch(r'wallet-toolbox-[0-9.]+',tag)
           assets=[]
           for mid in bundle['modules']:
               assert re.fullmatch(r'gga-[a-z-]+',mid)
@@ -43,6 +43,6 @@ jobs:
               item=mid+'-v'+j['version']
               if subprocess.run(['gh','release','view',item],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode:
                   subprocess.run(['gh','release','create',item,str(p/'module.json'),str(p/(item+'.zip')),*map(str,p.glob('*.pdf')),'--target',subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),'--title',j['title']+' '+j['version'],'--notes',j['description']+' Install using '+j['manifest'],'--latest=false'],check=True)
-          if subprocess.run(['gh','release','view',tag],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode:
+          if tag and subprocess.run(['gh','release','view',tag],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode:
               subprocess.run(['gh','release','create',tag,*assets,'--target',subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),'--title','GGA Toolbox and Wallet suite (Beta)','--notes-file','releases/NOTES.md'],check=True)
           PY

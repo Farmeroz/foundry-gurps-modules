@@ -25,7 +25,7 @@ https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/g
 GGA Roll Clarity 0.2.0
 https://github.com/Farmeroz/gga-roll-clarity/releases/latest/download/module.json
 
-GGA Toolbox 0.1.1 (Beta)
+GGA Toolbox 0.1.2 (Beta)
 https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-toolbox/module.json
 
 GGA Vitality Reserve 0.1.7 (Beta)
