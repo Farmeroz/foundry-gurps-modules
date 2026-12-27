@@ -148,11 +148,11 @@ export const catalogue = [
   {
     "id": "gga-toolbox",
     "title": "GGA Toolbox",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "channel": "beta",
     "repository": "https://github.com/Farmeroz/foundry-gurps-modules/tree/main/releases/gga-toolbox",
     "manifest": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-toolbox/module.json",
-    "download": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-toolbox/gga-toolbox-v0.1.1.zip",
+    "download": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-toolbox/gga-toolbox-v0.1.2.zip",
     "minimumFoundry": "14",
     "maximumFoundry": "14",
     "minimumGGA": "0.18.28",

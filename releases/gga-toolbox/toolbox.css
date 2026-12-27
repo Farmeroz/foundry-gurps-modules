@@ -42,3 +42,6 @@
 .gt-body .gt-empty{padding:12px}
 .gt-body.gt-compact .gt-row{gap:4px}
 .gt-body.gt-compact button{padding-inline:7px}
+
+.gga-toolbox-suppressed{display:none!important}
+.gt-body .gt-options label:has([data-layout="toolbar"]){grid-column:1/-1}
