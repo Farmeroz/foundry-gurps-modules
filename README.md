@@ -17,7 +17,7 @@ Foundry can use the same manifest URL for future updates.  The complete plain-te
 
 | Module | Version | Status | Install | Requires | Purpose |
 |---|---:|---|---|---|---|
-| [GGA – Buff & Effect Assistant](https://github.com/Farmeroz/gga-buff-effect-assistant) | 0.1.3 | Beta | [Manifest](https://github.com/Farmeroz/gga-buff-effect-assistant/releases/latest/download/module.json) | lib-wrapper | GURPS 4e – Temporary attributes, skills, attacks and defences with saved presets and GM shortcuts. |
+| [GGA – Buff & Effect Assistant](https://github.com/Farmeroz/gga-buff-effect-assistant) | 0.1.4 | Beta | [Manifest](https://github.com/Farmeroz/gga-buff-effect-assistant/releases/latest/download/module.json) | lib-wrapper | GURPS 4e – Temporary attributes, skills, attacks and defences with saved presets and GM shortcuts. |
 | [GGA – Wallet Assistant](https://github.com/Farmeroz/gga-wallet-assistant) | 0.1.3 | Beta | [Manifest](https://github.com/Farmeroz/gga-wallet-assistant/releases/latest/download/module.json) | – | Manage accounts, currency, transfers, shared funds, loot and GM roster balances. |
 | [GGA Additional Attributes](https://github.com/Farmeroz/gga-additional-attributes) | 0.1.2 | Beta | [Manifest](https://github.com/Farmeroz/gga-additional-attributes/releases/latest/download/module.json) | lib-wrapper | Custom and derived attributes, skill reassignment, and portable campaign configurations for GURPS 4e Game Aid. |
 | [GGA Ammunition & Resource Assistant](https://github.com/Farmeroz/gga-ammo-resource-assistant) | 1.2.0 | Release | [Manifest](https://github.com/Farmeroz/gga-ammo-resource-assistant/releases/latest/download/module.json) | lib-wrapper | Ammunition, optional GURPS 4e malfunctions, bow preparation, throwing, reload, and resource workflows for GURPS Game Aid, with saved hotbar actions. |
@@ -46,6 +46,8 @@ These are ordinary Foundry updates with **Beta** in the module title.  Back up y
 Wallet and Toolbox target Foundry v14 with GURPS 4e Game Aid 0.18.28. Check individual manifests for requirements. Buff & Effect Assistant is restricted to GGA 0.18.28.
 
 ## Recent catalogue updates
+
+- **28 December 2026** – [Buff & Effect Assistant 0.1.4 (Beta)](https://github.com/Farmeroz/gga-buff-effect-assistant/releases/tag/v0.1.4) lets the GM specify the Weapon Master bonus already included per die. Only dice gained or lost change the bonus.
 
 - **28 December 2026** – [Buff & Effect Assistant 0.1.3 (Beta)](https://github.com/Farmeroz/gga-buff-effect-assistant/releases/tag/v0.1.3) highlights attacks that need a damage basis and lists external active effects in a separate read-only section.
 
