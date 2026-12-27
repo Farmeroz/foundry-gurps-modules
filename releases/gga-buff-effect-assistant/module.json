@@ -1,7 +1,7 @@
 {
   "id": "gga-buff-effect-assistant",
   "title": "GGA – Buff & Effect Assistant (Beta)",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Beta. GURPS 4e | Temporary attributes, skills, attacks and defences with saved presets and GM shortcuts.",
   "authors": [
     {
@@ -36,8 +36,9 @@
   "styles": [
     "panel.css"
   ],
-  "url": "https://github.com/Farmeroz/foundry-gurps-modules/tree/main/releases/gga-buff-effect-assistant",
-  "manifest": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-buff-effect-assistant/module.json",
-  "download": "https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-buff-effect-assistant/gga-buff-effect-assistant-v0.1.1.zip",
-  "readme": "README.md"
+  "url": "https://github.com/Farmeroz/gga-buff-effect-assistant",
+  "manifest": "https://github.com/Farmeroz/gga-buff-effect-assistant/releases/latest/download/module.json",
+  "download": "https://github.com/Farmeroz/gga-buff-effect-assistant/releases/download/v0.1.2/gga-buff-effect-assistant-v0.1.2.zip",
+  "readme": "README.md",
+  "bugs": "https://github.com/Farmeroz/gga-buff-effect-assistant/issues"
 }

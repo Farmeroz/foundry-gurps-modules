@@ -1,11 +1,11 @@
-GGA – Buff & Effect Assistant 0.1.1 (Beta)
-https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-buff-effect-assistant/module.json
+GGA – Buff & Effect Assistant 0.1.2 (Beta)
+https://github.com/Farmeroz/gga-buff-effect-assistant/releases/latest/download/module.json
 
-GGA – Wallet Assistant 0.1.1 (Beta)
-https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-wallet-assistant/module.json
+GGA – Wallet Assistant 0.1.2 (Beta)
+https://github.com/Farmeroz/gga-wallet-assistant/releases/latest/download/module.json
 
-GGA Additional Attributes 0.1.1 (Beta)
-https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-additional-attributes/module.json
+GGA Additional Attributes 0.1.2 (Beta)
+https://github.com/Farmeroz/gga-additional-attributes/releases/latest/download/module.json
 
 GGA Ammunition & Resource Assistant 1.2.0
 https://github.com/Farmeroz/gga-ammo-resource-assistant/releases/latest/download/module.json
@@ -19,14 +19,14 @@ https://github.com/Farmeroz/gga-expanded-criticals/releases/latest/download/modu
 GGA GM Control Sheet 0.5.2
 https://github.com/Farmeroz/gga-gm-control-sheet/releases/latest/download/module.json
 
-GGA Initiative Assistant 0.1.1 (Beta)
-https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-initiative-assistant/module.json
+GGA Initiative Assistant 0.1.2 (Beta)
+https://github.com/Farmeroz/gga-initiative-assistant/releases/latest/download/module.json
 
 GGA Roll Clarity 0.2.0
 https://github.com/Farmeroz/gga-roll-clarity/releases/latest/download/module.json
 
-GGA Toolbox 0.1.2 (Beta)
-https://raw.githubusercontent.com/Farmeroz/foundry-gurps-modules/main/releases/gga-toolbox/module.json
+GGA Toolbox 0.1.3 (Beta)
+https://github.com/Farmeroz/gga-toolbox/releases/latest/download/module.json
 
 GGA Vitality Reserve 0.1.7 (Beta)
 https://github.com/Farmeroz/gga-vitality-reserve/releases/latest/download/module.json
