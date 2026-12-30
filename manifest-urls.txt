@@ -22,6 +22,9 @@ https://github.com/Farmeroz/gga-gm-control-sheet/releases/latest/download/module
 GGA Initiative Assistant 0.1.2 (Beta)
 https://github.com/Farmeroz/gga-initiative-assistant/releases/latest/download/module.json
 
+GGA Repertoire – Technique Assistant 0.1.0 (Beta)
+https://github.com/Farmeroz/gga-repertoire/releases/latest/download/module.json
+
 GGA Roll Clarity 0.2.0
 https://github.com/Farmeroz/gga-roll-clarity/releases/latest/download/module.json
 
